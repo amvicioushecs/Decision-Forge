@@ -1,0 +1,6 @@
+{
+  "name": "Decision Forge",
+  "description": "5-stage decision maker framework with AI bias checks, regret-minimization scenarios, and logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
